@@ -1,0 +1,18 @@
+# OpenMC outputs (les fichiers lourds)
+*.h5
+*.xml
+*.out
+*.properties
+source.*
+summary.h5
+plots.xml
+
+# VS Code & OS
+.vscode/
+.DS_Store
+*.swp
+
+# Python & Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
